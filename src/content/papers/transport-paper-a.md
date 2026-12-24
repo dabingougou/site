@@ -1,9 +1,9 @@
 ---
-title: "Productivity benefits of urban transportation megaprojects"
+title: "Productivity benefits of urban transportation megaprojects: A general equilibrium analysis of «Grand Paris Express»"
 year: 2023
 venue: "Transportation Research Part B, 174"
 authors: ["Alex Anas", "Huibin Chang"]
-summary: "Quantifies how large urban transportation investments affect economic productivity, with implications for long-horizon infrastructure decisions."
+summary: "This paper uses a general equilibrium model to evaluate the Grand Paris Express, a rail megaproject that will link the inner suburbs of Paris. We find that the project lowers prices and raises output, benefits that travel time savings alone would miss."
 tags: ["transport economics", "productivity", "infrastructure", "urban economics"]
 links:
   paper: "https://sciencedirect.com/science/article/abs/pii/S0191261523000474"
@@ -11,7 +11,7 @@ featured: true
 ---
 
 ## What's this paper about?
-Big transportation projects can generate measurable productivity gains, not just travel-time savings.
+This paper uses a general equilibrium model to evaluate the Grand Paris Express, a rail megaproject that will link the inner suburbs of Paris. We find that the project lowers prices and raises output, benefits that travel time savings alone would miss.
 
 The core question is whether standard project evaluation misses broader productivity effects that matter for long-run growth and welfare.
 

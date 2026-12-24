@@ -10,6 +10,8 @@ links:
 featured: true
 ---
 
+<p><a href="https://sciencedirect.com/science/article/abs/pii/S0191261523000474" target="_blank" rel="noopener noreferrer">Journal article link</a></p>
+
 ## What's this paper about?
 This paper uses a general equilibrium model to evaluate the Grand Paris Express, a rail megaproject that will link the inner suburbs of Paris. We find that the project lowers prices and raises output, benefits that travel time savings alone would miss.
 
